@@ -1,0 +1,40 @@
+{
+  "topics": 50,
+  "date_range": [
+    "2024-07-01",
+    "2026-12-13"
+  ],
+  "median_topic": {
+    "days": 896.0,
+    "median_daily_views_recent": 5547.0,
+    "p99_abs_move_raw": 1.2622585574709002,
+    "p99_abs_move_7d": 0.3341697445062185,
+    "max_up_move_raw": 7.1166548160641545,
+    "max_up_move_7d": 1.7382011663056725,
+    "wipe_10x_raw": 0.4579984381570253,
+    "wipe_10x_7d": 0.08957867286905163,
+    "max_up_move_7d_capped": 0.5718462405563656,
+    "wipe_10x_7d_capped": 0.09223847019122611,
+    "coincident_burst_days": 0.0,
+    "wipe_5x_raw": 0.19385474860335195,
+    "wipe_5x_7d": 0.02939422084794792,
+    "wipe_2x_raw": 0.04150372439478585,
+    "wipe_2x_7d": 0.00562429696287964,
+    "automated_share": 0.04310828624052658,
+    "days_bot_gap_over_10pct": 12.5,
+    "fake_views_10pct_raw": 554.7,
+    "fake_views_10pct_7d": 3875.875,
+    "n_spikes": 15.5,
+    "median_spike_half_life_days": 2.0
+  },
+  "share_topics_wipe10x_raw_over_5pct": 1.0,
+  "share_topics_wipe10x_7d_over_5pct": 0.74,
+  "small_half_median_fake_views_10pct_7d": 1668.55,
+  "big_half_median_fake_views_10pct_7d": 6309.499999999999,
+  "small_half_median_wipe10x_7d": 0.06524184476940383,
+  "big_half_median_wipe10x_7d": 0.09786276715410573,
+  "topics_with_coincident_bursts": 8,
+  "max_up_move_7d_median_topic": 1.7382011663056725,
+  "max_up_move_7d_capped_median_topic": 0.5718462405563656,
+  "pooled_automated_share": 0.06440766539514758
+}
